@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BSTU.Results.Collection</id>
+    <version>1.0.0</version>
+    <authors>Прохор</authors>
+    <description>Потокобезопасный сервис для работы с JSON-коллекцией результатов</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Newtonsoft.Json" version="13.0.4" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\bin\Release\net8.0\BSTU.Results.Collection.dll" target="lib\net8.0\BSTU.Results.Collection.dll" />
+  </files>
+</package>

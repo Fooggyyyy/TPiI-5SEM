@@ -1,0 +1,1041 @@
+2025-10-29 20:59:01.590 +03:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-29 20:59:01.637 +03:00 [DBG] Hosting starting
+2025-10-29 20:59:01.643 +03:00 [DBG] Middleware loaded
+2025-10-29 20:59:01.644 +03:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16505 B).
+2025-10-29 20:59:01.644 +03:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-10-29 20:59:01.665 +03:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-10-29 20:59:01.696 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 20:59:01.699 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 20:59:01.700 +03:00 [DBG] Loaded hosting startup assembly ASPA0011_1
+2025-10-29 20:59:01.700 +03:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-10-29 20:59:01.700 +03:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-10-29 20:59:01.700 +03:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-10-29 20:59:01.720 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 20:59:01.720 +03:00 [INF] Hosting environment: Development
+2025-10-29 20:59:01.720 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 20:59:01.720 +03:00 [DBG] Hosting started
+2025-10-29 20:59:01.830 +03:00 [DBG] Connection id "0HNGN2JBQMHOQ" accepted.
+2025-10-29 20:59:01.830 +03:00 [DBG] Connection id "0HNGN2JBQMHOR" accepted.
+2025-10-29 20:59:01.830 +03:00 [DBG] Connection id "0HNGN2JBQMHOQ" received FIN.
+2025-10-29 20:59:01.830 +03:00 [DBG] Connection id "0HNGN2JBQMHOR" received FIN.
+2025-10-29 20:59:01.831 +03:00 [DBG] Connection id "0HNGN2JBQMHOR" started.
+2025-10-29 20:59:01.831 +03:00 [DBG] Connection id "0HNGN2JBQMHOQ" started.
+2025-10-29 20:59:01.837 +03:00 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-10-29 20:59:01.837 +03:00 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-10-29 20:59:01.856 +03:00 [DBG] Connection id "0HNGN2JBQMHOQ" stopped.
+2025-10-29 20:59:01.856 +03:00 [DBG] Connection id "0HNGN2JBQMHOR" stopped.
+2025-10-29 20:59:01.858 +03:00 [DBG] Connection id "0HNGN2JBQMHOQ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-29 20:59:01.858 +03:00 [DBG] Connection id "0HNGN2JBQMHOR" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-29 20:59:02.134 +03:00 [DBG] Connection id "0HNGN2JBQMHOS" accepted.
+2025-10-29 20:59:02.134 +03:00 [DBG] Connection id "0HNGN2JBQMHOS" started.
+2025-10-29 20:59:02.166 +03:00 [DBG] Connection 0HNGN2JBQMHOS established using the following protocol: "Tls13"
+2025-10-29 20:59:02.180 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "SETTINGS" frame for stream ID 0 with length 24 and flags "NONE".
+2025-10-29 20:59:02.182 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "WINDOW_UPDATE" frame for stream ID 0 with length 4 and flags 0x0.
+2025-10-29 20:59:02.183 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "SETTINGS" frame for stream ID 0 with length 24 and flags "NONE".
+2025-10-29 20:59:02.183 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "SETTINGS" frame for stream ID 0 with length 0 and flags "ACK".
+2025-10-29 20:59:02.184 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "WINDOW_UPDATE" frame for stream ID 0 with length 4 and flags 0x0.
+2025-10-29 20:59:02.184 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "HEADERS" frame for stream ID 1 with length 471 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 20:59:02.197 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "SETTINGS" frame for stream ID 0 with length 0 and flags "ACK".
+2025-10-29 20:59:02.204 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 20:59:02.303 +03:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-10-29 20:59:02.303 +03:00 [VRB] All hosts are allowed.
+2025-10-29 20:59:02.313 +03:00 [DBG] No candidates found for the request path '/'
+2025-10-29 20:59:02.314 +03:00 [DBG] Request did not match any endpoints
+2025-10-29 20:59:02.317 +03:00 [DBG] The request path  does not match the path filter
+2025-10-29 20:59:02.321 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "HEADERS" frame for stream ID 1 with length 45 and flags "END_STREAM, END_HEADERS".
+2025-10-29 20:59:02.321 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 118.7076ms
+2025-10-29 20:59:02.323 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 20:59:13.389 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "HEADERS" frame for stream ID 3 with length 61 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 20:59:13.390 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "PING" frame for stream ID 0 with length 8 and flags "NONE".
+2025-10-29 20:59:13.390 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "PING" frame for stream ID 0 with length 8 and flags "ACK".
+2025-10-29 20:59:13.390 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 20:59:13.393 +03:00 [VRB] All hosts are allowed.
+2025-10-29 20:59:13.394 +03:00 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-29 20:59:13.394 +03:00 [DBG] Request did not match any endpoints
+2025-10-29 20:59:13.419 +03:00 [DBG] Response markup is scheduled to include Browser Link script injection.
+2025-10-29 20:59:13.420 +03:00 [DBG] Response markup is scheduled to include browser refresh script injection.
+2025-10-29 20:59:13.420 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "HEADERS" frame for stream ID 3 with length 58 and flags "END_HEADERS".
+2025-10-29 20:59:13.425 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 3 with length 4096 and flags "NONE".
+2025-10-29 20:59:13.427 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 3 with length 960 and flags "NONE".
+2025-10-29 20:59:13.428 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 3 with length 81 and flags "NONE".
+2025-10-29 20:59:13.428 +03:00 [DBG] Response markup was updated to include Browser Link script injection.
+2025-10-29 20:59:13.428 +03:00 [DBG] Response markup was updated to include browser refresh script injection.
+2025-10-29 20:59:13.428 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 3 with length 0 and flags "END_STREAM".
+2025-10-29 20:59:13.428 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 38.3526ms
+2025-10-29 20:59:13.429 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "WINDOW_UPDATE" frame for stream ID 0 with length 4 and flags 0x0.
+2025-10-29 20:59:13.435 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "HEADERS" frame for stream ID 5 with length 116 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 20:59:13.436 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 20:59:13.437 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "HEADERS" frame for stream ID 5 with length 60 and flags "END_HEADERS".
+2025-10-29 20:59:13.437 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 5 with length 16384 and flags "NONE".
+2025-10-29 20:59:13.437 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 5 with length 121 and flags "NONE".
+2025-10-29 20:59:13.438 +03:00 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2025-10-29 20:59:13.438 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 5 with length 0 and flags "END_STREAM".
+2025-10-29 20:59:13.439 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.7805ms
+2025-10-29 20:59:13.441 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "HEADERS" frame for stream ID 7 with length 58 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 20:59:13.441 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 20:59:13.453 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "HEADERS" frame for stream ID 7 with length 149 and flags "END_HEADERS".
+2025-10-29 20:59:13.453 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 9986 and flags "NONE".
+2025-10-29 20:59:13.454 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.455 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.455 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.455 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.455 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.455 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.455 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.456 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.456 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.456 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.456 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.456 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.456 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.457 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 10240 and flags "NONE".
+2025-10-29 20:59:13.457 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 1806 and flags "NONE".
+2025-10-29 20:59:13.457 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 7 with length 0 and flags "END_STREAM".
+2025-10-29 20:59:13.457 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.038ms
+2025-10-29 20:59:13.548 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" received "HEADERS" frame for stream ID 9 with length 75 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 20:59:13.549 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 20:59:13.549 +03:00 [VRB] All hosts are allowed.
+2025-10-29 20:59:13.549 +03:00 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-29 20:59:13.549 +03:00 [DBG] Request did not match any endpoints
+2025-10-29 20:59:13.553 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "HEADERS" frame for stream ID 9 with length 35 and flags "END_HEADERS".
+2025-10-29 20:59:13.553 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.5857ms
+2025-10-29 20:59:13.554 +03:00 [VRB] Connection id "0HNGN2JBQMHOS" sending "DATA" frame for stream ID 9 with length 1341 and flags "END_STREAM".
+2025-10-29 22:52:54.779 +03:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-29 22:52:55.042 +03:00 [DBG] Hosting starting
+2025-10-29 22:52:55.055 +03:00 [DBG] Middleware loaded
+2025-10-29 22:52:55.058 +03:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16505 B).
+2025-10-29 22:52:55.059 +03:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-10-29 22:52:55.103 +03:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-10-29 22:52:55.159 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 22:52:55.163 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 22:52:55.164 +03:00 [DBG] Loaded hosting startup assembly ASPA0011_1
+2025-10-29 22:52:55.164 +03:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-10-29 22:52:55.164 +03:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-10-29 22:52:55.164 +03:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-10-29 22:52:55.187 +03:00 [DBG] Connection id "0HNGN4J0ALHPD" received FIN.
+2025-10-29 22:52:55.187 +03:00 [DBG] Connection id "0HNGN4J0ALHPC" received FIN.
+2025-10-29 22:52:55.191 +03:00 [DBG] Connection id "0HNGN4J0ALHPC" accepted.
+2025-10-29 22:52:55.191 +03:00 [DBG] Connection id "0HNGN4J0ALHPD" accepted.
+2025-10-29 22:52:55.191 +03:00 [DBG] Connection id "0HNGN4J0ALHPC" started.
+2025-10-29 22:52:55.191 +03:00 [DBG] Connection id "0HNGN4J0ALHPD" started.
+2025-10-29 22:52:55.198 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 22:52:55.198 +03:00 [INF] Hosting environment: Development
+2025-10-29 22:52:55.199 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 22:52:55.199 +03:00 [DBG] Hosting started
+2025-10-29 22:52:55.202 +03:00 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-10-29 22:52:55.202 +03:00 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-10-29 22:52:55.219 +03:00 [DBG] Connection id "0HNGN4J0ALHPD" stopped.
+2025-10-29 22:52:55.219 +03:00 [DBG] Connection id "0HNGN4J0ALHPC" stopped.
+2025-10-29 22:52:55.223 +03:00 [DBG] Connection id "0HNGN4J0ALHPD" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-29 22:52:55.223 +03:00 [DBG] Connection id "0HNGN4J0ALHPC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-29 22:52:58.078 +03:00 [DBG] Connection id "0HNGN4J0ALHPE" accepted.
+2025-10-29 22:52:58.079 +03:00 [DBG] Connection id "0HNGN4J0ALHPE" started.
+2025-10-29 22:52:58.121 +03:00 [DBG] Connection 0HNGN4J0ALHPE established using the following protocol: "Tls13"
+2025-10-29 22:52:58.140 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "SETTINGS" frame for stream ID 0 with length 24 and flags "NONE".
+2025-10-29 22:52:58.144 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "WINDOW_UPDATE" frame for stream ID 0 with length 4 and flags 0x0.
+2025-10-29 22:52:58.144 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "SETTINGS" frame for stream ID 0 with length 24 and flags "NONE".
+2025-10-29 22:52:58.145 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "SETTINGS" frame for stream ID 0 with length 0 and flags "ACK".
+2025-10-29 22:52:58.145 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "WINDOW_UPDATE" frame for stream ID 0 with length 4 and flags 0x0.
+2025-10-29 22:52:58.145 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "HEADERS" frame for stream ID 1 with length 517 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 22:52:58.159 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "SETTINGS" frame for stream ID 0 with length 0 and flags "ACK".
+2025-10-29 22:52:58.167 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 22:52:58.315 +03:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-10-29 22:52:58.315 +03:00 [VRB] All hosts are allowed.
+2025-10-29 22:52:58.330 +03:00 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-29 22:52:58.331 +03:00 [DBG] Request did not match any endpoints
+2025-10-29 22:52:58.402 +03:00 [DBG] Response markup is scheduled to include Browser Link script injection.
+2025-10-29 22:52:58.403 +03:00 [DBG] Response markup is scheduled to include browser refresh script injection.
+2025-10-29 22:52:58.405 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "HEADERS" frame for stream ID 1 with length 66 and flags "END_HEADERS".
+2025-10-29 22:52:58.417 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 1 with length 4096 and flags "NONE".
+2025-10-29 22:52:58.427 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 1 with length 960 and flags "NONE".
+2025-10-29 22:52:58.428 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 1 with length 81 and flags "NONE".
+2025-10-29 22:52:58.433 +03:00 [DBG] Response markup was updated to include Browser Link script injection.
+2025-10-29 22:52:58.435 +03:00 [DBG] Response markup was updated to include browser refresh script injection.
+2025-10-29 22:52:58.438 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 1 with length 0 and flags "END_STREAM".
+2025-10-29 22:52:58.441 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 274.2115ms
+2025-10-29 22:52:58.470 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "HEADERS" frame for stream ID 3 with length 74 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 22:52:58.471 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "HEADERS" frame for stream ID 5 with length 57 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 22:52:58.472 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 22:52:58.472 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 22:52:58.474 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "HEADERS" frame for stream ID 3 with length 60 and flags "END_HEADERS".
+2025-10-29 22:52:58.475 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 3 with length 16384 and flags "NONE".
+2025-10-29 22:52:58.475 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 3 with length 121 and flags "NONE".
+2025-10-29 22:52:58.477 +03:00 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2025-10-29 22:52:58.478 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 3 with length 0 and flags "END_STREAM".
+2025-10-29 22:52:58.478 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 5.5626ms
+2025-10-29 22:52:58.497 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "HEADERS" frame for stream ID 5 with length 119 and flags "END_HEADERS".
+2025-10-29 22:52:58.497 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 9986 and flags "NONE".
+2025-10-29 22:52:58.499 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.499 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.500 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.500 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.500 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.500 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.501 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.501 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.502 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.502 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.502 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.502 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.503 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.503 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 10240 and flags "NONE".
+2025-10-29 22:52:58.504 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 1806 and flags "NONE".
+2025-10-29 22:52:58.505 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 5 with length 0 and flags "END_STREAM".
+2025-10-29 22:52:58.505 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.8201ms
+2025-10-29 22:52:59.080 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" received "HEADERS" frame for stream ID 7 with length 74 and flags "END_STREAM, END_HEADERS, PRIORITY".
+2025-10-29 22:52:59.081 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 22:52:59.081 +03:00 [VRB] All hosts are allowed.
+2025-10-29 22:52:59.082 +03:00 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-29 22:52:59.082 +03:00 [DBG] Request did not match any endpoints
+2025-10-29 22:52:59.088 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "HEADERS" frame for stream ID 7 with length 35 and flags "END_HEADERS".
+2025-10-29 22:52:59.088 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 7 with length 5462 and flags "NONE".
+2025-10-29 22:52:59.089 +03:00 [VRB] Connection id "0HNGN4J0ALHPE" sending "DATA" frame for stream ID 7 with length 0 and flags "END_STREAM".
+2025-10-29 22:52:59.089 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.1882ms
+2025-10-29 22:54:29.109 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 22:54:29.156 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 22:54:29.202 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 22:54:29.204 +03:00 [INF] Hosting environment: Development
+2025-10-29 22:54:29.206 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 22:54:29.749 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 22:54:29.972 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 224.0468ms
+2025-10-29 22:54:30.038 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 22:54:30.038 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 22:54:30.051 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 12.6101ms
+2025-10-29 22:54:30.077 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.8833ms
+2025-10-29 22:54:30.153 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 22:54:30.169 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.8464ms
+2025-10-29 22:54:36.625 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 22:54:36.643 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 18.6462ms
+2025-10-29 22:54:36.654 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 22:54:39.416 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 22:54:39.429 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 12.6911ms
+2025-10-29 22:54:39.447 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 22:54:39.454 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 22:54:39.455 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 7.9651ms
+2025-10-29 22:54:39.482 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.8683ms
+2025-10-29 22:54:39.566 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 22:54:39.593 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.0525ms
+2025-10-29 22:54:44.354 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 22:54:44.410 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:54:44.460 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:54:44.478 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 22:54:44.491 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 22:54:44.525 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 52.4969ms
+2025-10-29 22:54:44.530 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:54:44.533 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 178.5609ms
+2025-10-29 22:55:08.422 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 65
+2025-10-29 22:55:08.432 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:55:08.455 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:55:08.586 +03:00 [ERR] Ошибка при добавлении канала: The channel has been closed.
+2025-10-29 22:55:08.642 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-29 22:55:08.647 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 182.3996ms
+2025-10-29 22:55:08.652 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:55:08.659 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 204 null null 236.5632ms
+2025-10-29 22:55:34.208 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 65
+2025-10-29 22:55:34.220 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:55:34.225 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:55:34.239 +03:00 [ERR] Ошибка при добавлении канала: The channel has been closed.
+2025-10-29 22:55:34.257 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 22:55:34.312 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 75.6377ms
+2025-10-29 22:55:34.322 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:55:34.331 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 123.1422ms
+2025-10-29 22:55:56.410 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 22:55:56.421 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:55:56.425 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:55:56.432 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 22:55:56.437 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 22:55:56.441 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 9.9135ms
+2025-10-29 22:55:56.449 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:55:56.455 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 44.6979ms
+2025-10-29 22:55:57.777 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 22:55:57.784 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:55:57.787 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:55:57.793 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 22:55:57.797 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 22:55:57.802 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 9.1186ms
+2025-10-29 22:55:57.808 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:55:57.813 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 35.3635ms
+2025-10-29 22:57:45.459 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 72
+2025-10-29 22:57:45.465 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:57:45.468 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:57:45.510 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 22:57:45.530 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 58.2327ms
+2025-10-29 22:57:45.534 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:57:45.539 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 79.9955ms
+2025-10-29 22:58:37.470 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 22:58:37.532 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 22:58:37.580 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 22:58:37.582 +03:00 [INF] Hosting environment: Development
+2025-10-29 22:58:37.584 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 22:58:38.198 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 22:58:38.459 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 263.5993ms
+2025-10-29 22:58:38.505 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 22:58:38.505 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 22:58:38.516 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 10.8582ms
+2025-10-29 22:58:38.545 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.289ms
+2025-10-29 22:58:38.636 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 22:58:38.655 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.3217ms
+2025-10-29 22:58:41.463 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 22:58:41.478 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 15.2664ms
+2025-10-29 22:58:41.490 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 22:58:45.290 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 22:58:45.307 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 16.7008ms
+2025-10-29 22:58:45.325 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 22:58:45.333 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 8.8216ms
+2025-10-29 22:58:45.336 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 22:58:45.370 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.8327ms
+2025-10-29 22:58:45.467 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 22:58:45.487 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.3286ms
+2025-10-29 22:58:49.878 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 22:58:49.895 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:58:49.918 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:58:49.936 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 22:58:49.946 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 22:58:49.968 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 35.6697ms
+2025-10-29 22:58:49.975 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:58:49.980 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 101.8901ms
+2025-10-29 22:59:12.928 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 80
+2025-10-29 22:59:12.941 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:59:12.955 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:59:13.039 +03:00 [ERR] Ошибка при добавлении канала: The channel has been closed.
+2025-10-29 22:59:13.071 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 22:59:13.079 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 115.09ms
+2025-10-29 22:59:13.084 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:59:13.088 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 159.9387ms
+2025-10-29 22:59:17.687 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 22:59:17.693 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:59:17.696 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:59:17.701 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 22:59:17.705 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 22:59:17.711 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 10.4145ms
+2025-10-29 22:59:17.717 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:59:17.719 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 31.6095ms
+2025-10-29 22:59:21.537 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 22:59:21.546 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:59:21.549 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:59:21.554 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 22:59:21.556 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 22:59:21.562 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 7.9787ms
+2025-10-29 22:59:21.568 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 22:59:21.574 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 37.1265ms
+2025-10-29 22:59:24.929 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 80
+2025-10-29 22:59:24.937 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:59:24.941 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 22:59:24.949 +03:00 [ERR] Ошибка при добавлении канала: The channel has been closed.
+2025-10-29 22:59:24.964 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 22:59:24.971 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 24.0924ms
+2025-10-29 22:59:24.977 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 22:59:24.983 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 53.4824ms
+2025-10-29 23:00:42.019 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 23:00:42.076 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 23:00:42.153 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 23:00:42.157 +03:00 [INF] Hosting environment: Development
+2025-10-29 23:00:42.161 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 23:00:42.502 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:00:42.713 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 211.1709ms
+2025-10-29 23:00:42.734 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:00:42.734 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:00:42.748 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 14.18ms
+2025-10-29 23:00:42.775 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.6133ms
+2025-10-29 23:00:42.954 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:00:42.969 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.5624ms
+2025-10-29 23:00:43.899 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 23:00:43.921 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 21.8817ms
+2025-10-29 23:00:43.935 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 23:00:46.237 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:00:46.251 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 13.887ms
+2025-10-29 23:00:46.272 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:00:46.279 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:00:46.283 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 10.7533ms
+2025-10-29 23:00:46.305 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.6587ms
+2025-10-29 23:00:46.391 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:00:46.412 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.9929ms
+2025-10-29 23:01:04.309 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 67
+2025-10-29 23:01:04.321 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:01:04.344 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:01:04.384 +03:00 [ERR] Ошибка при добавлении канала: The channel has been closed.
+2025-10-29 23:01:04.417 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:01:04.434 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 78.7766ms
+2025-10-29 23:01:04.440 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:01:04.444 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 135.1408ms
+2025-10-29 23:05:27.211 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 23:05:27.258 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 23:05:27.299 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 23:05:27.301 +03:00 [INF] Hosting environment: Development
+2025-10-29 23:05:27.303 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 23:05:28.187 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:05:28.390 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 203.7034ms
+2025-10-29 23:05:28.423 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:05:28.423 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:05:28.467 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 43.6851ms
+2025-10-29 23:05:28.493 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 70.2119ms
+2025-10-29 23:05:28.965 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:05:28.981 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.3939ms
+2025-10-29 23:05:32.375 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 23:05:32.393 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 17.7979ms
+2025-10-29 23:05:32.404 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 23:05:35.002 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:05:35.015 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 13.4321ms
+2025-10-29 23:05:35.033 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:05:35.043 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 9.8731ms
+2025-10-29 23:05:35.043 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:05:35.069 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.942ms
+2025-10-29 23:05:35.321 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:05:35.336 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.0719ms
+2025-10-29 23:05:53.384 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 67
+2025-10-29 23:05:53.405 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:05:53.468 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:05:53.547 +03:00 [ERR] Ошибка при добавлении канала: The channel has been closed.
+2025-10-29 23:05:53.615 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:05:53.642 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 160.2026ms
+2025-10-29 23:05:53.650 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:05:53.657 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 272.4249ms
+2025-10-29 23:09:41.649 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 23:09:41.695 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 23:09:41.732 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 23:09:41.734 +03:00 [INF] Hosting environment: Development
+2025-10-29 23:09:41.736 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 23:09:42.274 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:09:42.561 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 287.7158ms
+2025-10-29 23:09:42.710 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:09:42.710 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:09:42.739 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 28.9237ms
+2025-10-29 23:09:42.801 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 90.711ms
+2025-10-29 23:09:42.900 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:09:42.918 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.8603ms
+2025-10-29 23:09:43.289 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 23:09:43.308 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 18.7357ms
+2025-10-29 23:09:43.319 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 23:09:46.692 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:09:46.708 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 15.6382ms
+2025-10-29 23:09:46.725 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:09:46.733 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:09:46.738 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 12.7204ms
+2025-10-29 23:09:46.762 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.4428ms
+2025-10-29 23:09:46.887 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:09:46.909 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.1966ms
+2025-10-29 23:10:08.777 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 67
+2025-10-29 23:10:08.792 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:08.821 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:08.871 +03:00 [INF] Добавлен канал new со статусом "ACTIVE"
+2025-10-29 23:10:08.882 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:10:08.897 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 64.7727ms
+2025-10-29 23:10:08.903 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:08.907 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 129.6013ms
+2025-10-29 23:10:13.790 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:10:13.800 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:10:13.808 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:13.815 +03:00 [INF] Запрошен список всех каналов (1)
+2025-10-29 23:10:13.820 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:10:13.826 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 11.5482ms
+2025-10-29 23:10:13.831 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:10:13.835 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 44.7904ms
+2025-10-29 23:10:20.446 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 70
+2025-10-29 23:10:20.453 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:20.457 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:20.465 +03:00 [WRN] Исключение 404: Неверно указана команда
+2025-10-29 23:10:20.480 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:10:20.487 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 24.8678ms
+2025-10-29 23:10:20.494 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:20.497 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 51.6ms
+2025-10-29 23:10:25.709 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 69
+2025-10-29 23:10:25.715 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:25.717 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:25.722 +03:00 [INF] Добавлен канал new1 со статусом "ACTIVE"
+2025-10-29 23:10:25.726 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:10:25.729 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 8.3933ms
+2025-10-29 23:10:25.735 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:25.739 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 30.1848ms
+2025-10-29 23:10:32.071 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 69
+2025-10-29 23:10:32.077 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:32.081 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:32.085 +03:00 [INF] Добавлен канал new2 со статусом "ACTIVE"
+2025-10-29 23:10:32.088 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:10:32.091 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 6.9246ms
+2025-10-29 23:10:32.097 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:32.099 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 28.0017ms
+2025-10-29 23:10:34.306 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:10:34.311 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:10:34.314 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:34.318 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:10:34.321 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:10:34.326 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 8.3249ms
+2025-10-29 23:10:34.331 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:10:34.335 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 29.5059ms
+2025-10-29 23:10:40.608 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 67
+2025-10-29 23:10:40.614 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:40.619 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:40.632 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:10:40.657 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 29.7092ms
+2025-10-29 23:10:40.666 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:40.673 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 65.4752ms
+2025-10-29 23:10:46.325 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 69
+2025-10-29 23:10:46.330 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:46.332 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:46.337 +03:00 [INF] Добавлен канал new2 со статусом "CLOSED"
+2025-10-29 23:10:46.344 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-29 23:10:46.347 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 10.0895ms
+2025-10-29 23:10:46.350 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:10:46.352 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 204 null null 27.3554ms
+2025-10-29 23:10:49.123 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:10:49.132 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:10:49.134 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:10:49.140 +03:00 [INF] Запрошен список всех каналов (4)
+2025-10-29 23:10:49.145 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:10:49.151 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 11.4478ms
+2025-10-29 23:10:49.156 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:10:49.161 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 38.0267ms
+2025-10-29 23:11:34.285 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 27
+2025-10-29 23:11:34.294 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:11:34.308 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:11:34.336 +03:00 [INF] Удалено 1 закрытых каналов
+2025-10-29 23:11:34.343 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:11:34.351 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 27.4438ms
+2025-10-29 23:11:34.357 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:11:34.364 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 79.04ms
+2025-10-29 23:11:41.193 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:11:41.199 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:41.202 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:11:41.208 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:11:41.212 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:11:41.217 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 9.2107ms
+2025-10-29 23:11:41.222 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:41.226 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 32.3417ms
+2025-10-29 23:11:42.644 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:11:42.652 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:42.655 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:11:42.663 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:11:42.667 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:11:42.675 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 11.7215ms
+2025-10-29 23:11:42.679 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:42.686 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 41.6619ms
+2025-10-29 23:11:43.106 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:11:43.113 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:43.119 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:11:43.128 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:11:43.135 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:11:43.142 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 14.0452ms
+2025-10-29 23:11:43.149 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:43.155 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 49.7281ms
+2025-10-29 23:11:50.756 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 34
+2025-10-29 23:11:50.764 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:11:50.768 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:11:50.776 +03:00 [WRN] Исключение 404: Ничего не найдено
+2025-10-29 23:11:50.783 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:11:50.787 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 12.4333ms
+2025-10-29 23:11:50.792 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:11:50.798 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 42.0413ms
+2025-10-29 23:11:55.913 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:11:55.919 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:55.922 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:11:55.929 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:11:55.934 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:11:55.939 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 10.4215ms
+2025-10-29 23:11:55.944 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:11:55.948 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 35.5774ms
+2025-10-29 23:12:07.776 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 17
+2025-10-29 23:12:07.782 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:12:07.784 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:07.790 +03:00 [WRN] Исключение 404: Ничего не найдено
+2025-10-29 23:12:07.795 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:12:07.803 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 14.1086ms
+2025-10-29 23:12:07.811 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:12:07.817 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 40.9343ms
+2025-10-29 23:12:10.191 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 17
+2025-10-29 23:12:10.200 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:12:10.204 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:10.214 +03:00 [WRN] Исключение 404: Ничего не найдено
+2025-10-29 23:12:10.224 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:12:10.232 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 18.0967ms
+2025-10-29 23:12:10.236 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:12:10.242 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 50.1796ms
+2025-10-29 23:12:12.355 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:12:12.365 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:12:12.370 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:12.376 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:12:12.383 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:12:12.391 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 14.717ms
+2025-10-29 23:12:12.395 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:12:12.400 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 44.8631ms
+2025-10-29 23:12:12.966 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:12:12.976 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:12:12.981 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:12.990 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:12:12.995 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:12:13.003 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 13.1655ms
+2025-10-29 23:12:13.008 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:12:13.013 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 46.5371ms
+2025-10-29 23:12:13.373 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:12:13.387 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:12:13.391 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:13.399 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:12:13.403 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:12:13.412 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 12.7834ms
+2025-10-29 23:12:13.418 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:12:13.423 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 49.6559ms
+2025-10-29 23:12:28.195 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 18
+2025-10-29 23:12:28.209 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:12:28.214 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:28.222 +03:00 [WRN] Исключение 404: Неверно указана команда
+2025-10-29 23:12:28.229 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:12:28.234 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 13.7742ms
+2025-10-29 23:12:28.238 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:12:28.241 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 46.4266ms
+2025-10-29 23:12:53.424 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 92
+2025-10-29 23:12:53.428 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:12:53.439 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:12:53.510 +03:00 [WRN] Исключение 404: Неверно указаны параметры
+2025-10-29 23:12:53.517 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:12:53.521 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 74.0435ms
+2025-10-29 23:12:53.525 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:12:53.529 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 105.1534ms
+2025-10-29 23:13:10.402 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels/guid - null null
+2025-10-29 23:13:10.414 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:13:10.430 +03:00 [INF] Route matched with {action = "GetGuidChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetGuidChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:13:10.444 +03:00 [INF] Запрошена очередь, элементов: 0
+2025-10-29 23:13:10.448 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[GuidChannelServiceLibary.GuidChannel, GuidChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:13:10.476 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1) in 35.9742ms
+2025-10-29 23:13:10.481 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:13:10.486 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels/guid - 200 null application/json; charset=utf-8 84.3434ms
+2025-10-29 23:14:33.044 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 184
+2025-10-29 23:14:33.052 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:14:33.068 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:14:33.123 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:14:33.131 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 53.8316ms
+2025-10-29 23:14:33.138 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:14:33.144 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 400 null application/problem+json; charset=utf-8 100.4116ms
+2025-10-29 23:14:50.763 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 185
+2025-10-29 23:14:50.770 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:14:50.773 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:14:50.782 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:14:50.789 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 7.9786ms
+2025-10-29 23:14:50.794 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:14:50.799 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 400 null application/problem+json; charset=utf-8 35.9363ms
+2025-10-29 23:15:00.569 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels/guid - null null
+2025-10-29 23:15:00.576 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:15:00.580 +03:00 [INF] Route matched with {action = "GetGuidChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetGuidChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:00.587 +03:00 [INF] Запрошена очередь, элементов: 0
+2025-10-29 23:15:00.592 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[GuidChannelServiceLibary.GuidChannel, GuidChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:15:00.598 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1) in 11.7786ms
+2025-10-29 23:15:00.604 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:15:00.610 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels/guid - 200 null application/json; charset=utf-8 40.4881ms
+2025-10-29 23:15:03.923 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels/guid - null null
+2025-10-29 23:15:03.931 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:15:03.934 +03:00 [INF] Route matched with {action = "GetGuidChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetGuidChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:03.941 +03:00 [INF] Запрошена очередь, элементов: 0
+2025-10-29 23:15:03.945 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[GuidChannelServiceLibary.GuidChannel, GuidChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:15:03.951 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1) in 10.1005ms
+2025-10-29 23:15:03.956 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:15:03.960 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels/guid - 200 null application/json; charset=utf-8 37.0823ms
+2025-10-29 23:15:11.977 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 30
+2025-10-29 23:15:11.984 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:15:11.986 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:11.993 +03:00 [WRN] Исключение 404: Неверно указана команда
+2025-10-29 23:15:12.003 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:15:12.010 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 18.1287ms
+2025-10-29 23:15:12.016 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:15:12.019 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 42.5521ms
+2025-10-29 23:15:21.933 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 34
+2025-10-29 23:15:21.945 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:15:21.950 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:21.956 +03:00 [WRN] Исключение 404: Ничего не найдено
+2025-10-29 23:15:21.966 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:15:21.974 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 19.1244ms
+2025-10-29 23:15:21.982 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:15:21.988 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 54.8777ms
+2025-10-29 23:15:30.903 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 69
+2025-10-29 23:15:30.912 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:15:30.916 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:30.920 +03:00 [INF] Добавлен канал new2 со статусом "CLOSED"
+2025-10-29 23:15:30.927 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-29 23:15:30.933 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 14.4105ms
+2025-10-29 23:15:30.943 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:15:30.951 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 204 null null 48.4894ms
+2025-10-29 23:15:31.655 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 69
+2025-10-29 23:15:31.664 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:15:31.670 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:31.682 +03:00 [INF] Добавлен канал new2 со статусом "CLOSED"
+2025-10-29 23:15:31.690 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-10-29 23:15:31.695 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 13.5048ms
+2025-10-29 23:15:31.701 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:15:31.707 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 204 null null 52.139ms
+2025-10-29 23:15:33.629 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:15:33.635 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:15:33.639 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:33.643 +03:00 [INF] Запрошен список всех каналов (5)
+2025-10-29 23:15:33.648 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:15:33.655 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 11.9177ms
+2025-10-29 23:15:33.660 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:15:33.664 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 35.2209ms
+2025-10-29 23:15:38.940 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 34
+2025-10-29 23:15:38.944 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:15:38.947 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:38.953 +03:00 [INF] Удалено 2 закрытых каналов
+2025-10-29 23:15:38.955 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:15:38.958 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 6.0925ms
+2025-10-29 23:15:38.963 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:15:38.967 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 26.8608ms
+2025-10-29 23:15:45.340 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:15:45.347 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:15:45.350 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:15:45.353 +03:00 [INF] Запрошен список всех каналов (3)
+2025-10-29 23:15:45.356 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:15:45.360 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 7.4075ms
+2025-10-29 23:15:45.364 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:15:45.368 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 28.2102ms
+2025-10-29 23:16:36.849 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 28
+2025-10-29 23:16:36.858 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:16:36.863 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:16:36.873 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:16:36.881 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 10.6587ms
+2025-10-29 23:16:36.887 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:16:36.893 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 43.82ms
+2025-10-29 23:16:43.060 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 17
+2025-10-29 23:16:43.069 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:16:43.072 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:16:43.080 +03:00 [WRN] Исключение 404: Ничего не найдено
+2025-10-29 23:16:43.090 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:16:43.097 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 17.7397ms
+2025-10-29 23:16:43.102 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:16:43.108 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 47.8207ms
+2025-10-29 23:16:46.009 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 17
+2025-10-29 23:16:46.018 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:16:46.020 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:16:46.026 +03:00 [WRN] Исключение 404: Ничего не найдено
+2025-10-29 23:16:46.036 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:16:46.045 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 20.3561ms
+2025-10-29 23:16:46.055 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:16:46.061 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 52.0233ms
+2025-10-29 23:18:21.983 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 37
+2025-10-29 23:18:21.990 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:18:21.992 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:18:21.996 +03:00 [WRN] Исключение 404: Неверно указаны параметры
+2025-10-29 23:18:22.001 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:18:22.003 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 8.0882ms
+2025-10-29 23:18:22.007 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:18:22.011 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 27.4721ms
+2025-10-29 23:18:53.788 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 23:18:53.856 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 23:18:53.895 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 23:18:53.896 +03:00 [INF] Hosting environment: Development
+2025-10-29 23:18:53.899 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 23:18:54.113 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:18:56.807 +03:00 [INF] Now listening on: https://localhost:7003
+2025-10-29 23:18:56.859 +03:00 [INF] Now listening on: http://localhost:5068
+2025-10-29 23:18:56.911 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 23:18:56.913 +03:00 [INF] Hosting environment: Development
+2025-10-29 23:18:56.917 +03:00 [INF] Content root path: C:\Users\useer-b9497e4c\source\repos\ASPA\ASPA0011_1
+2025-10-29 23:18:56.936 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:18:57.150 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 213.3249ms
+2025-10-29 23:18:57.174 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:18:57.175 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:18:57.183 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 9.9336ms
+2025-10-29 23:18:57.207 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.8222ms
+2025-10-29 23:18:57.317 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:18:57.330 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.5177ms
+2025-10-29 23:18:59.353 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/ - null null
+2025-10-29 23:18:59.368 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/ - 404 0 null 14.9401ms
+2025-10-29 23:18:59.380 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7003/, Response status code: 404
+2025-10-29 23:19:04.786 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/index.html - null null
+2025-10-29 23:19:04.800 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/index.html - 200 null text/html;charset=utf-8 15.0048ms
+2025-10-29 23:19:04.823 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-29 23:19:04.829 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/_vs/browserLink - null null
+2025-10-29 23:19:04.837 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 13.7104ms
+2025-10-29 23:19:04.857 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.1951ms
+2025-10-29 23:19:04.969 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - null null
+2025-10-29 23:19:04.984 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.34ms
+2025-10-29 23:19:18.351 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:18.370 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:18.432 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:18.505 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:18.521 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:18.549 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 105.0687ms
+2025-10-29 23:19:18.553 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:18.557 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 205.659ms
+2025-10-29 23:19:19.763 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:19.777 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:19.784 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:19.797 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:19.804 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:19.814 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 19.6654ms
+2025-10-29 23:19:19.822 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:19.831 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 67.5037ms
+2025-10-29 23:19:20.073 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:20.083 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.090 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:20.100 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:20.108 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:20.114 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 15.3118ms
+2025-10-29 23:19:20.122 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.128 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 55.6885ms
+2025-10-29 23:19:20.208 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:20.217 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.223 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:20.233 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:20.241 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:20.249 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 15.8749ms
+2025-10-29 23:19:20.255 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.261 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 52.3503ms
+2025-10-29 23:19:20.337 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:20.347 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.352 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:20.363 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:20.369 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:20.376 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 14.0097ms
+2025-10-29 23:19:20.382 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.387 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 49.7822ms
+2025-10-29 23:19:20.457 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:20.464 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.468 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:20.478 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:20.482 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:20.489 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 11.2828ms
+2025-10-29 23:19:20.495 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.500 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 43.2608ms
+2025-10-29 23:19:20.572 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/channels - application/json 73
+2025-10-29 23:19:20.586 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.590 +03:00 [INF] Route matched with {action = "AddChanels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddChanels(ASPA0011_1.Models.DTO.AddChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:20.601 +03:00 [INF] Добавлен канал string со статусом "ACTIVE"
+2025-10-29 23:19:20.608 +03:00 [INF] Executing OkObjectResult, writing value of type 'ChannelServiceLibary.ChannelItem'.
+2025-10-29 23:19:20.617 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1) in 16.7544ms
+2025-10-29 23:19:20.623 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.AddChanels (ASPA0011_1)'
+2025-10-29 23:19:20.629 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 56.8768ms
+2025-10-29 23:19:23.095 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:19:23.102 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:19:23.116 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:23.124 +03:00 [INF] Запрошен список всех каналов (7)
+2025-10-29 23:19:23.127 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:19:23.134 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 12.4218ms
+2025-10-29 23:19:23.140 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:19:23.143 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 47.9167ms
+2025-10-29 23:19:37.333 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 37
+2025-10-29 23:19:37.342 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:19:37.354 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:37.394 +03:00 [INF] Закрыты каналы, reason: string
+2025-10-29 23:19:37.399 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:19:37.405 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 40.2229ms
+2025-10-29 23:19:37.410 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:19:37.415 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 82.2831ms
+2025-10-29 23:19:41.114 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:19:41.122 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:19:41.125 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:41.134 +03:00 [INF] Запрошен список всех каналов (7)
+2025-10-29 23:19:41.140 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:19:41.147 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 13.6354ms
+2025-10-29 23:19:41.151 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:19:41.154 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 40.3619ms
+2025-10-29 23:19:57.916 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 24
+2025-10-29 23:19:57.929 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:19:57.935 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:19:57.952 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:19:57.988 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 46.156ms
+2025-10-29 23:19:57.993 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:19:57.997 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 81.0008ms
+2025-10-29 23:20:04.575 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 18
+2025-10-29 23:20:04.580 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:20:04.583 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:20:04.589 +03:00 [INF] Открыты каналы, state: "ACTIVE"
+2025-10-29 23:20:04.593 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:20:04.601 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 12.8013ms
+2025-10-29 23:20:04.607 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:20:04.614 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 38.5919ms
+2025-10-29 23:20:07.940 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:20:07.946 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:20:07.948 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:20:07.958 +03:00 [INF] Запрошен список всех каналов (7)
+2025-10-29 23:20:07.964 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:20:07.971 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 13.7599ms
+2025-10-29 23:20:07.977 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:20:07.982 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 42.4867ms
+2025-10-29 23:20:56.607 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 89
+2025-10-29 23:20:56.614 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:20:56.617 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:20:56.624 +03:00 [INF] Закрыты каналы, reason: причина
+2025-10-29 23:20:56.627 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:20:56.631 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 10.4829ms
+2025-10-29 23:20:56.634 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:20:56.637 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 29.7501ms
+2025-10-29 23:21:12.344 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 88
+2025-10-29 23:21:12.352 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:21:12.356 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:21:12.364 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:21:12.368 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 7.9292ms
+2025-10-29 23:21:12.372 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:21:12.376 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 32.3836ms
+2025-10-29 23:21:25.824 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 81
+2025-10-29 23:21:25.830 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:21:25.833 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:21:25.840 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:21:25.843 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 5.3183ms
+2025-10-29 23:21:25.846 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:21:25.852 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 27.662ms
+2025-10-29 23:21:38.919 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 80
+2025-10-29 23:21:38.924 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:21:38.928 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:21:38.935 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-29 23:21:38.939 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 5.784ms
+2025-10-29 23:21:38.943 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:21:38.946 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 400 null application/problem+json; charset=utf-8 26.8649ms
+2025-10-29 23:22:26.323 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 80
+2025-10-29 23:22:26.332 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:22:26.336 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:22:26.346 +03:00 [WRN] Исключение 404: Неверно указаны параметры
+2025-10-29 23:22:26.379 +03:00 [INF] Executing ObjectResult, writing value of type 'ChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:22:26.393 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 50.0468ms
+2025-10-29 23:22:26.401 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:22:26.408 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 500 null application/json; charset=utf-8 85.0636ms
+2025-10-29 23:22:31.027 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7003/api/channels - application/json 79
+2025-10-29 23:22:31.033 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:22:31.036 +03:00 [INF] Route matched with {action = "UpdateChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateChannels(ASPA0011_1.Models.DTO.UpdateChannelRequestDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:22:31.042 +03:00 [INF] Открыты каналы, state: "ACTIVE"
+2025-10-29 23:22:31.045 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:22:31.052 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1) in 10.3889ms
+2025-10-29 23:22:31.055 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.UpdateChannels (ASPA0011_1)'
+2025-10-29 23:22:31.058 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 31.4273ms
+2025-10-29 23:22:48.961 +03:00 [INF] Request starting HTTP/2 DELETE https://localhost:7003/api/channels - application/json 17
+2025-10-29 23:22:48.968 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:22:48.979 +03:00 [INF] Route matched with {action = "DeleteChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteChannels(ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:22:48.993 +03:00 [INF] Удалены все каналы (7)
+2025-10-29 23:22:48.997 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:22:49.000 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1) in 14.7149ms
+2025-10-29 23:22:49.005 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.DeleteChannels (ASPA0011_1)'
+2025-10-29 23:22:49.007 +03:00 [INF] Request finished HTTP/2 DELETE https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 46.0031ms
+2025-10-29 23:22:53.317 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels - null null
+2025-10-29 23:22:53.323 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:22:53.326 +03:00 [INF] Route matched with {action = "GetAllChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:22:53.331 +03:00 [INF] Запрошен список всех каналов (0)
+2025-10-29 23:22:53.335 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ChannelServiceLibary.ChannelItem, ChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:22:53.340 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1) in 8.881ms
+2025-10-29 23:22:53.344 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetAllChannels (ASPA0011_1)'
+2025-10-29 23:22:53.348 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels - 200 null application/json; charset=utf-8 30.5111ms
+2025-10-29 23:23:23.687 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels/guid - null null
+2025-10-29 23:23:23.695 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:23:23.709 +03:00 [INF] Route matched with {action = "GetGuidChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetGuidChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:23:23.721 +03:00 [INF] Запрошена очередь, элементов: 0
+2025-10-29 23:23:23.725 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[GuidChannelServiceLibary.GuidChannel, GuidChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:23:23.747 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1) in 30.8858ms
+2025-10-29 23:23:23.751 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:23:23.757 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels/guid - 200 null application/json; charset=utf-8 69.7934ms
+2025-10-29 23:23:48.046 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 81
+2025-10-29 23:23:48.058 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:23:48.074 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:23:48.140 +03:00 [ERR] Некорректный JSON: string
+2025-10-29 23:23:48.170 +03:00 [WRN] Исключение 404: Некорректный формат JSON данных
+2025-10-29 23:23:48.180 +03:00 [INF] Executing ObjectResult, writing value of type 'GuidChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:23:48.191 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 108.4842ms
+2025-10-29 23:23:48.198 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:23:48.204 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 500 null application/json; charset=utf-8 158.4311ms
+2025-10-29 23:24:05.493 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 170
+2025-10-29 23:24:05.510 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:05.518 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:05.542 +03:00 [INF] Добавлен канал MyChannel со статусом "ACTIVE"
+2025-10-29 23:24:05.552 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:05.570 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 38.5448ms
+2025-10-29 23:24:05.582 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:05.590 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 96.4036ms
+2025-10-29 23:24:08.404 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 170
+2025-10-29 23:24:08.416 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.420 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:08.428 +03:00 [INF] Добавлен канал MyChannel со статусом "ACTIVE"
+2025-10-29 23:24:08.433 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:08.440 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 13.2626ms
+2025-10-29 23:24:08.446 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.450 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 46.0756ms
+2025-10-29 23:24:08.565 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 170
+2025-10-29 23:24:08.572 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.578 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:08.589 +03:00 [INF] Добавлен канал MyChannel со статусом "ACTIVE"
+2025-10-29 23:24:08.597 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:08.604 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 15.0024ms
+2025-10-29 23:24:08.612 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.617 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 51.923ms
+2025-10-29 23:24:08.713 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 170
+2025-10-29 23:24:08.721 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.725 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:08.733 +03:00 [INF] Добавлен канал MyChannel со статусом "ACTIVE"
+2025-10-29 23:24:08.739 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:08.745 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 13.4463ms
+2025-10-29 23:24:08.751 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.755 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 41.9604ms
+2025-10-29 23:24:08.863 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 170
+2025-10-29 23:24:08.878 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.884 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:08.897 +03:00 [INF] Добавлен канал MyChannel со статусом "ACTIVE"
+2025-10-29 23:24:08.905 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:08.912 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 15.5685ms
+2025-10-29 23:24:08.919 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:08.925 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 62.3111ms
+2025-10-29 23:24:12.727 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7003/api/channels/guid - null null
+2025-10-29 23:24:12.736 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:24:12.741 +03:00 [INF] Route matched with {action = "GetGuidChannels", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetGuidChannels() on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:12.750 +03:00 [INF] Запрошена очередь, элементов: 5
+2025-10-29 23:24:12.755 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[GuidChannelServiceLibary.GuidChannel, GuidChannelService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-29 23:24:12.761 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1) in 11.2581ms
+2025-10-29 23:24:12.768 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.GetGuidChannels (ASPA0011_1)'
+2025-10-29 23:24:12.774 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7003/api/channels/guid - 200 null application/json; charset=utf-8 46.7124ms
+2025-10-29 23:24:47.741 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 62
+2025-10-29 23:24:47.748 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:47.751 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:47.758 +03:00 [INF] Просмотр канала MyChannel
+2025-10-29 23:24:47.762 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:47.766 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 9.7123ms
+2025-10-29 23:24:47.769 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:47.773 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 32.3774ms
+2025-10-29 23:24:51.555 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 62
+2025-10-29 23:24:51.572 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:51.579 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:51.594 +03:00 [INF] Просмотр канала MyChannel
+2025-10-29 23:24:51.603 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:51.614 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 20.9831ms
+2025-10-29 23:24:51.624 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:51.634 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 78.0287ms
+2025-10-29 23:24:52.123 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 62
+2025-10-29 23:24:52.133 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:52.137 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:24:52.146 +03:00 [INF] Просмотр канала MyChannel
+2025-10-29 23:24:52.151 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:24:52.158 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 13.4306ms
+2025-10-29 23:24:52.163 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:24:52.170 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 46.967ms
+2025-10-29 23:25:02.613 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 65
+2025-10-29 23:25:02.619 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:25:02.622 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:25:02.627 +03:00 [INF] Удалён канал MyChannel
+2025-10-29 23:25:02.629 +03:00 [INF] Executing OkObjectResult, writing value of type 'GuidChannelServiceLibary.GuidChannel'.
+2025-10-29 23:25:02.632 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 6.2113ms
+2025-10-29 23:25:02.635 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:25:02.640 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 200 null application/json; charset=utf-8 26.5689ms
+2025-10-29 23:25:03.586 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 65
+2025-10-29 23:25:03.603 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:25:03.607 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:25:03.618 +03:00 [WRN] Попытка удалить несуществующий канал "16e61077-3b63-42b2-bcad-92ef2a97a6d3"
+2025-10-29 23:25:03.628 +03:00 [WRN] Исключение 404: Элемент с id 16e61077-3b63-42b2-bcad-92ef2a97a6d3 не найден
+2025-10-29 23:25:03.639 +03:00 [INF] Executing ObjectResult, writing value of type 'GuidChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:25:03.646 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 29.481ms
+2025-10-29 23:25:03.653 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:25:03.658 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 500 null application/json; charset=utf-8 71.9759ms
+2025-10-29 23:25:04.528 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7003/api/queue - application/json 65
+2025-10-29 23:25:04.536 +03:00 [INF] Executing endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:25:04.542 +03:00 [INF] Route matched with {action = "QueueOperation", controller = "Channels"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] QueueOperation(ASPA0011_1.Models.DTO.QueueOperationDTO) on controller ASPA0011_1.Controllers.ChannelsController (ASPA0011_1).
+2025-10-29 23:25:04.552 +03:00 [WRN] Попытка удалить несуществующий канал "16e61077-3b63-42b2-bcad-92ef2a97a6d3"
+2025-10-29 23:25:04.562 +03:00 [WRN] Исключение 404: Элемент с id 16e61077-3b63-42b2-bcad-92ef2a97a6d3 не найден
+2025-10-29 23:25:04.573 +03:00 [INF] Executing ObjectResult, writing value of type 'GuidChannelServiceLibary.ErrorMessage'.
+2025-10-29 23:25:04.580 +03:00 [INF] Executed action ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1) in 28.7134ms
+2025-10-29 23:25:04.586 +03:00 [INF] Executed endpoint 'ASPA0011_1.Controllers.ChannelsController.QueueOperation (ASPA0011_1)'
+2025-10-29 23:25:04.591 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7003/api/queue - 500 null application/json; charset=utf-8 63.2016ms

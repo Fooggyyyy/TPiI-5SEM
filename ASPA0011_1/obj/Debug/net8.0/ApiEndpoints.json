@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "ASPA0011_1.Controllers.ChannelsController",
+    "Method": "GetAllChannels",
+    "RelativePath": "api/channels",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ASPA0011_1.Controllers.ChannelsController",
+    "Method": "AddChanels",
+    "RelativePath": "api/channels",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ASPA0011_1.Models.DTO.AddChannelRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ASPA0011_1.Controllers.ChannelsController",
+    "Method": "UpdateChannels",
+    "RelativePath": "api/channels",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ASPA0011_1.Models.DTO.UpdateChannelRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ASPA0011_1.Controllers.ChannelsController",
+    "Method": "DeleteChannels",
+    "RelativePath": "api/channels",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ASPA0011_1.Models.DTO.DeleteAllClosedChannelsDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ASPA0011_1.Controllers.ChannelsController",
+    "Method": "GetGuidChannels",
+    "RelativePath": "api/channels/guid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ASPA0011_1.Controllers.ChannelsController",
+    "Method": "QueueOperation",
+    "RelativePath": "api/queue",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ASPA0011_1.Models.DTO.QueueOperationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

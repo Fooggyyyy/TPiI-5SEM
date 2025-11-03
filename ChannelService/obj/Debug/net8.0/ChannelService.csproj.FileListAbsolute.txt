@@ -1,0 +1,12 @@
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\bin\Debug\net8.0\ChannelService.deps.json
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\bin\Debug\net8.0\ChannelService.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\bin\Debug\net8.0\ChannelService.pdb
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.csproj.AssemblyReference.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.AssemblyInfoInputs.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.AssemblyInfo.cs
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.csproj.CoreCompileInputs.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\refint\ChannelService.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ChannelService.pdb
+C:\Users\useer-b9497e4c\source\repos\ASPA\ChannelService\obj\Debug\net8.0\ref\ChannelService.dll

@@ -1,0 +1,12 @@
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\bin\Debug\net8.0\GuidChannelService.deps.json
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\bin\Debug\net8.0\GuidChannelService.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\bin\Debug\net8.0\GuidChannelService.pdb
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.csproj.AssemblyReference.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.AssemblyInfoInputs.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.AssemblyInfo.cs
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.csproj.CoreCompileInputs.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\refint\GuidChannelService.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\GuidChannelService.pdb
+C:\Users\useer-b9497e4c\source\repos\ASPA\GuidChannelService\obj\Debug\net8.0\ref\GuidChannelService.dll

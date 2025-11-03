@@ -1,0 +1,319 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\controllers\\channelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\controllers\\channelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\logs\\warning-error-fatal.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\logs\\warning-error-fatal.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\logs\\warning-error-critical20251029_004.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\logs\\warning-error-critical20251029_004.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\logs\\warning-error-critical20251029_005.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\logs\\warning-error-critical20251029_005.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D536B42-7701-4529-A460-194B1C9AAFF2}|ChannelService\\ChannelService.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\channelservice\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D536B42-7701-4529-A460-194B1C9AAFF2}|ChannelService\\ChannelService.csproj|solutionrelative:channelservice\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D536B42-7701-4529-A460-194B1C9AAFF2}|ChannelService\\ChannelService.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\channelservice\\channelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D536B42-7701-4529-A460-194B1C9AAFF2}|ChannelService\\ChannelService.csproj|solutionrelative:channelservice\\channelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\models\\dto\\queueoperationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\models\\dto\\queueoperationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\models\\dto\\updatechannelrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\models\\dto\\updatechannelrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\models\\dto\\deleteallclosedchannelsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\models\\dto\\deleteallclosedchannelsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{179DD4F3-89EA-46D0-9FC5-1B26FB95ACD6}|GuidChannelService\\GuidChannelService.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\guidchannelservice\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{179DD4F3-89EA-46D0-9FC5-1B26FB95ACD6}|GuidChannelService\\GuidChannelService.csproj|solutionrelative:guidchannelservice\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{179DD4F3-89EA-46D0-9FC5-1B26FB95ACD6}|GuidChannelService\\GuidChannelService.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\guidchannelservice\\guidchannelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{179DD4F3-89EA-46D0-9FC5-1B26FB95ACD6}|GuidChannelService\\GuidChannelService.csproj|solutionrelative:guidchannelservice\\guidchannelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0011_1\\models\\dto\\addchannelrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0507749-3A88-4643-9230-E1BD2699FA9D}|ASPA0011_1\\ASPA0011_1.csproj|solutionrelative:aspa0011_1\\models\\dto\\addchannelrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D27F3E-BBFE-488B-9EA3-3211362B2E97}|ASPA0010_1\\ASPA0010_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0010_1\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6D27F3E-BBFE-488B-9EA3-3211362B2E97}|ASPA0010_1\\ASPA0010_1.csproj|solutionrelative:aspa0010_1\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1294F254-5D93-4B97-B88C-3B829171F2CE}|ResultsCollection\\ResultsCollection.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\resultscollection\\results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1294F254-5D93-4B97-B88C-3B829171F2CE}|ResultsCollection\\ResultsCollection.csproj|solutionrelative:resultscollection\\results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823416A1-7BC6-446B-B944-1E84C0E3A088}|Authenticate\\Authenticate.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\authenticate\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{823416A1-7BC6-446B-B944-1E84C0E3A088}|Authenticate\\Authenticate.csproj|solutionrelative:authenticate\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823416A1-7BC6-446B-B944-1E84C0E3A088}|Authenticate\\Authenticate.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\authenticate\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{823416A1-7BC6-446B-B944-1E84C0E3A088}|Authenticate\\Authenticate.csproj|solutionrelative:authenticate\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D27F3E-BBFE-488B-9EA3-3211362B2E97}|ASPA0010_1\\ASPA0010_1.csproj|c:\\users\\useer-b9497e4c\\source\\repos\\aspa\\aspa0010_1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6D27F3E-BBFE-488B-9EA3-3211362B2E97}|ASPA0010_1\\ASPA0010_1.csproj|solutionrelative:aspa0010_1\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "warning-error-critical20251029_004.txt",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\logs\\warning-error-critical20251029_004.txt",
+              "RelativeDocumentMoniker": "ASPA0011_1\\logs\\warning-error-critical20251029_004.txt",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\logs\\warning-error-critical20251029_004.txt",
+              "RelativeToolTip": "ASPA0011_1\\logs\\warning-error-critical20251029_004.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-30T05:08:22.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "warning-error-critical20251029_005.txt",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\logs\\warning-error-critical20251029_005.txt",
+              "RelativeDocumentMoniker": "ASPA0011_1\\logs\\warning-error-critical20251029_005.txt",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\logs\\warning-error-critical20251029_005.txt",
+              "RelativeToolTip": "ASPA0011_1\\logs\\warning-error-critical20251029_005.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-30T05:08:20.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "warning-error-fatal.txt",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\logs\\warning-error-fatal.txt",
+              "RelativeDocumentMoniker": "ASPA0011_1\\logs\\warning-error-fatal.txt",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\logs\\warning-error-fatal.txt",
+              "RelativeToolTip": "ASPA0011_1\\logs\\warning-error-fatal.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-30T05:08:19.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChannelService.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ChannelService\\ChannelService.cs",
+              "RelativeDocumentMoniker": "ChannelService\\ChannelService.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ChannelService\\ChannelService.cs",
+              "RelativeToolTip": "ChannelService\\ChannelService.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAmwHoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:54:07.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QueueOperationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\QueueOperationDTO.cs",
+              "RelativeDocumentMoniker": "ASPA0011_1\\Models\\DTO\\QueueOperationDTO.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\QueueOperationDTO.cs",
+              "RelativeToolTip": "ASPA0011_1\\Models\\DTO\\QueueOperationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:46:28.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateChannelRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\UpdateChannelRequestDTO.cs",
+              "RelativeDocumentMoniker": "ASPA0011_1\\Models\\DTO\\UpdateChannelRequestDTO.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\UpdateChannelRequestDTO.cs",
+              "RelativeToolTip": "ASPA0011_1\\Models\\DTO\\UpdateChannelRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:39:08.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA0011_1\\Program.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Program.cs*",
+              "RelativeToolTip": "ASPA0011_1\\Program.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:18:17.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChannelsController.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Controllers\\ChannelsController.cs",
+              "RelativeDocumentMoniker": "ASPA0011_1\\Controllers\\ChannelsController.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Controllers\\ChannelsController.cs*",
+              "RelativeToolTip": "ASPA0011_1\\Controllers\\ChannelsController.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:09:26.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteAllClosedChannelsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\DeleteAllClosedChannelsDTO.cs",
+              "RelativeDocumentMoniker": "ASPA0011_1\\Models\\DTO\\DeleteAllClosedChannelsDTO.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\DeleteAllClosedChannelsDTO.cs",
+              "RelativeToolTip": "ASPA0011_1\\Models\\DTO\\DeleteAllClosedChannelsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:58:18.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GuidChannelService.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\GuidChannelService\\GuidChannelService.cs",
+              "RelativeDocumentMoniker": "GuidChannelService\\GuidChannelService.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\GuidChannelService\\GuidChannelService.cs",
+              "RelativeToolTip": "GuidChannelService\\GuidChannelService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwD4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:46:16.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Data.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\GuidChannelService\\Data.cs",
+              "RelativeDocumentMoniker": "GuidChannelService\\Data.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\GuidChannelService\\Data.cs",
+              "RelativeToolTip": "GuidChannelService\\Data.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:02:38.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Data.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ChannelService\\Data.cs",
+              "RelativeDocumentMoniker": "ChannelService\\Data.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ChannelService\\Data.cs",
+              "RelativeToolTip": "ChannelService\\Data.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:55:23.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddChannelRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\AddChannelRequestDTO.cs",
+              "RelativeDocumentMoniker": "ASPA0011_1\\Models\\DTO\\AddChannelRequestDTO.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0011_1\\Models\\DTO\\AddChannelRequestDTO.cs",
+              "RelativeToolTip": "ASPA0011_1\\Models\\DTO\\AddChannelRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:51:34.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResultsController.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0010_1\\Controllers\\ResultsController.cs",
+              "RelativeDocumentMoniker": "ASPA0010_1\\Controllers\\ResultsController.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0010_1\\Controllers\\ResultsController.cs",
+              "RelativeToolTip": "ASPA0010_1\\Controllers\\ResultsController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:21:52.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Results.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ResultsCollection\\Results.cs",
+              "RelativeDocumentMoniker": "ResultsCollection\\Results.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ResultsCollection\\Results.cs",
+              "RelativeToolTip": "ResultsCollection\\Results.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwvy4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:22:24.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0010_1\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ASPA0010_1\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\ASPA0010_1\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ASPA0010_1\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:21:55.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IdentityDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\Authenticate\\IdentityDBContext.cs",
+              "RelativeDocumentMoniker": "Authenticate\\IdentityDBContext.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\Authenticate\\IdentityDBContext.cs",
+              "RelativeToolTip": "Authenticate\\IdentityDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:22:12.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\Authenticate\\Auth.cs",
+              "RelativeDocumentMoniker": "Authenticate\\Auth.cs",
+              "ToolTip": "C:\\Users\\useer-b9497e4c\\source\\repos\\ASPA\\Authenticate\\Auth.cs",
+              "RelativeToolTip": "Authenticate\\Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:22:13.31Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

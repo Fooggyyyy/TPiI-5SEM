@@ -1,0 +1,12 @@
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\ResultsCollection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\ResultsCollection.AssemblyInfoInputs.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\ResultsCollection.AssemblyInfo.cs
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\ResultsCollection.csproj.CoreCompileInputs.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\ResultsCollection.csproj.AssemblyReference.cache
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\bin\Release\net8.0\BSTU.Results.Collection.deps.json
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\bin\Release\net8.0\BSTU.Results.Collection.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\bin\Release\net8.0\BSTU.Results.Collection.pdb
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\BSTU.Results.Collection.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\refint\BSTU.Results.Collection.dll
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\BSTU.Results.Collection.pdb
+C:\Users\useer-b9497e4c\source\repos\ASPA\ResultsCollection\obj\Release\net8.0\ref\BSTU.Results.Collection.dll

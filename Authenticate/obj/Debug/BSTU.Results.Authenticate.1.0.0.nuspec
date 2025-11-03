@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BSTU.Results.Authenticate</id>
+    <version>1.0.0</version>
+    <authors>YourName</authors>
+    <description>Authenticate service for Results API</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.AspNetCore.Authentication.JwtBearer" version="8.0.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Identity.EntityFrameworkCore" version="8.0.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Identity.UI" version="8.0.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore" version="8.0.20" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore.SqlServer" version="8.0.20" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\useer-b9497e4c\source\repos\ASPA\Authenticate\bin\Debug\net8.0\Authenticate.runtimeconfig.json" target="lib\net8.0\Authenticate.runtimeconfig.json" />
+    <file src="C:\Users\useer-b9497e4c\source\repos\ASPA\Authenticate\bin\Debug\net8.0\Authenticate.dll" target="lib\net8.0\Authenticate.dll" />
+  </files>
+</package>
